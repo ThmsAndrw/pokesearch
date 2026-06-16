@@ -28,7 +28,7 @@
             tools:srcCompat="@android:drawable/ic_dialog_map" />
 
         <Button
-            android:id="@+id/searchButton"
+            android:id="@+id/btnPesquisar"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Pesquisar"
@@ -36,7 +36,7 @@
             tools:layout_editor_absoluteY="452dp" />
 
         <EditText
-            android:id="@+id/textBox"
+            android:id="@+id/editEntrada"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:ems="10"
@@ -54,6 +54,14 @@
             android:textStyle="bold"
             tools:layout_editor_absoluteX="83dp"
             tools:layout_editor_absoluteY="321dp" />
+
+        <TextView
+            android:id="@+id/txtResultado"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="24sp"
+            tools:layout_editor_absoluteX="156dp"
+            tools:layout_editor_absoluteY="516dp" />
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>
